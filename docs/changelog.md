@@ -34,4 +34,4 @@ Home base for your media. [3-day trial, then $10 once.](https://dl.bashfra.me/lo
 - Show in Finder opens one window on the parent folder.
 - About Lodge lists the open-source acknowledgements.
 
-Requires macOS 14 or later. Universal app for Apple silicon and Intel Macs. Lodge isn't notarized, so the first time, right-click Lodge and choose Open, or go to System Settings > Privacy & Security > Open Anyway.
+Requires macOS 14 or later. Universal app for Apple silicon and Intel Macs. Lodge isn't notarized, so the first time, go to System Settings > Privacy & Security and click Open Anyway. On macOS 14, you can also right-click Lodge and choose Open.

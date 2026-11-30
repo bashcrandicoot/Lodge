@@ -58,7 +58,7 @@ Lodge asks only while it is running, and only when you are in another app. Keep 
 
 ## Why did macOS block Lodge?
 
-Lodge isn't notarized, so the first time, right-click Lodge and choose Open, or go to System Settings > Privacy & Security > Open Anyway.
+Lodge isn't notarized, so the first time, go to System Settings > Privacy & Security and click Open Anyway. On macOS 14, you can also right-click Lodge and choose Open.
 
 The first time Lodge reads a card, also allow access to files on a removable volume.
 
