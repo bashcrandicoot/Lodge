@@ -12,7 +12,7 @@ No account, no analytics, and copying never uploads anything. Lodge goes online 
 
 ## Open Lodge the first time
 
-Lodge isn't notarized, so the first time, right-click Lodge and choose Open, or go to System Settings > Privacy & Security > Open Anyway.
+Lodge isn't notarized, so the first time, go to System Settings > Privacy & Security and click Open Anyway. On macOS 14, you can also right-click Lodge and choose Open.
 
 ### macOS 15 Sequoia and later
 

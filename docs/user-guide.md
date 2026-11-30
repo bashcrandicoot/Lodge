@@ -8,7 +8,7 @@ The window is three columns, left to right: **Card**, **Media**, and **Destinati
 
 Open the .dmg, and drag Lodge to Applications.
 
-Lodge requires macOS 14.0 or later. Lodge isn't notarized, so the first time, right-click Lodge and choose Open, or go to System Settings > Privacy & Security > Open Anyway.
+Lodge requires macOS 14.0 or later. Lodge isn't notarized, so the first time, go to System Settings > Privacy & Security and click Open Anyway. On macOS 14, you can also right-click Lodge and choose Open.
 
 ### macOS 15 Sequoia and later
 
@@ -311,7 +311,7 @@ The menu bar menu has:
 
 Settings tabs are **General**, **Appearance**, **Presets**, **Destinations**, **Naming**, **Files**, and **Cameras**.
 
-In Settings ▸ Appearance, pick a theme: **Default**, **Aurora**, **Ocean**, **Twilight**, **Ember**, or **Forest**. Lodge starts in **Dark**, with the **Default** theme.
+In Settings ▸ Appearance, pick a theme: **Default**, **Aurora**, **Ocean**, **Twilight**, **Ember**, or **Forest**. Lodge is dark, with six themes. The default theme is **Default**.
 
 **Show files as** is **List**. The other choice is **Grid**. **Show thumbnails in the list** is off.
 
@@ -329,7 +329,7 @@ General groups these sections: **Files to Offload**, **Short Clips**, **After Of
 | Play a sound when an offload finishes | on |
 | Short clips | On, 5 seconds. Slider from **Off** to **30 s**; the stepper goes to 60 seconds. |
 | Theme | Default |
-| Appearance | Dark |
+| Appearance | Dark only |
 | Show files as | List |
 | Show thumbnails in the list | off |
 | Quick dump | off |
@@ -353,7 +353,7 @@ General groups these sections: **Files to Offload**, **Short Clips**, **After Of
 </figure>
 
 <figure>
-<img src="assets/screenshots/settings-appearance.webp" width="672" height="705" alt="Settings, Appearance. Theme is Default. Lodge starts in Dark." style="max-width:100%;height:auto">
+<img src="assets/screenshots/settings-appearance.webp" width="672" height="705" alt="Settings, Appearance. Theme is Default. Lodge is dark, with six themes." style="max-width:100%;height:auto">
 <figcaption>Settings, Appearance. Theme is Default.</figcaption>
 </figure>
 
